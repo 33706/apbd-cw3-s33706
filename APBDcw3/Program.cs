@@ -4,3 +4,4 @@
 // UŻYTKOWNIKÓW
 // SAMO WYPOŻYCZENIE
 
+// todo - Add Equipment, Person, Rental Manager class
